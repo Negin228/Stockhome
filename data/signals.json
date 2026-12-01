@@ -1,5 +1,5 @@
 {
-  "generated_at_pt": "11-30-2026 21:04",
+  "generated_at_pt": "11-30-2026 21:39",
   "buys": [
     {
       "bb_lower": 6.32,
@@ -49,10 +49,10 @@
         "exp_type": "MONTHLY",
         "weekly_available": false,
         "monthly_available": true,
-        "premium": 0.025,
+        "premium": 0.1,
         "delta_percent": 38.42364532019704,
-        "premium_percent": 0.30788177339901485,
-        "metric_sum": 38.73152709359606
+        "premium_percent": 1.2315270935960594,
+        "metric_sum": 39.655172413793096
       }
     },
     {
@@ -99,14 +99,14 @@
       "atr": 13.95,
       "put": {
         "strike": 240.0,
-        "expiration": "Jan 08, 2027",
-        "exp_type": "WEEKLY",
+        "expiration": "Jan 15, 2027",
+        "exp_type": "MONTHLY",
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 5.575,
+        "premium": 6.38,
         "delta_percent": 11.288534043025068,
-        "premium_percent": 2.060693427958897,
-        "metric_sum": 13.349227470983966
+        "premium_percent": 2.358246470022917,
+        "metric_sum": 13.646780513047986
       }
     },
     {
@@ -157,10 +157,10 @@
         "exp_type": "MONTHLY",
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 6.050000000000001,
+        "premium": 6.04,
         "delta_percent": 12.005031659828184,
-        "premium_percent": 7.605279406543422,
-        "metric_sum": 19.610311066371608
+        "premium_percent": 7.59270869678054,
+        "metric_sum": 19.597740356608725
       }
     }
   ],
