@@ -1,55 +1,5 @@
 [
   {
-    "ticker": "HON",
-    "company": "Honeywell International Inc.",
-    "strategy": "Call Credit (Bearish)",
-    "type": "bearish",
-    "is_squeeze": false,
-    "price": 233.86,
-    "market_cap": 74217463808.0,
-    "market_cap_str": "74.22B",
-    "mcap": 74.217463808,
-    "pe_check": false,
-    "growth_check": false,
-    "debt_check": true,
-    "health": 76.101,
-    "trailing_pe": 11.424524,
-    "forward_pe": 23.680418,
-    "earnings_growth": -0.636,
-    "debt_to_equity": 76.101,
-    "earnings_date": "2027-01-28",
-    "weekly_available": true,
-    "monthly_available": true,
-    "is_new": true,
-    "added_timestamp": "2026-12-02T09:16:42.801005",
-    "reasoning": "Det: Price > BBU(233.50) | ADX: 11.4 | RSI 63.7 (Moderate: Selling Theta.)"
-  },
-  {
-    "ticker": "ZS",
-    "company": "Zscaler, Inc.",
-    "strategy": "Call Credit (Bearish)",
-    "type": "bearish",
-    "is_squeeze": false,
-    "price": 257.89,
-    "market_cap": 42327080960.0,
-    "market_cap_str": "42.33B",
-    "mcap": 42.32708096,
-    "pe_check": false,
-    "growth_check": false,
-    "debt_check": true,
-    "health": 66.233,
-    "trailing_pe": null,
-    "forward_pe": 45.355503,
-    "earnings_growth": null,
-    "debt_to_equity": 66.233,
-    "earnings_date": "2027-02-25",
-    "weekly_available": true,
-    "monthly_available": true,
-    "is_new": true,
-    "added_timestamp": "2026-12-02T09:20:13.258490",
-    "reasoning": "Det: Price > BBU(257.30) | ADX: 22.9 | RSI 67.9 (Moderate: Selling Theta.)"
-  },
-  {
     "ticker": "TECH",
     "company": "Bio-Techne Corp",
     "strategy": "Call Credit (Bearish)",
@@ -71,7 +21,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-02T09:14:24.806374",
+    "added_timestamp": "2026-12-02T09:50:52.815719",
     "reasoning": "Det: Price > BBU(72.93) | ADX: 29.1 | RSI 64.4 (Moderate: Selling Theta.)"
   },
   {
@@ -96,7 +46,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-02T09:15:44.694106",
+    "added_timestamp": "2026-12-02T09:51:43.398547",
     "reasoning": "Det: Price < BBL(109.62) | ADX: 25.8 | RSI 35.6 (Moderate: Selling Theta.)"
   },
   {
@@ -121,8 +71,33 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-02T09:16:24.631740",
+    "added_timestamp": "2026-12-02T09:52:36.775060",
     "reasoning": "Det: Price > BBU(226.42) | ADX: 14.2 | RSI 64.8 (Moderate: Selling Theta.)"
+  },
+  {
+    "ticker": "HON",
+    "company": "Honeywell International Inc.",
+    "strategy": "Call Credit (Bearish)",
+    "type": "bearish",
+    "is_squeeze": false,
+    "price": 233.86,
+    "market_cap": 74217463808.0,
+    "market_cap_str": "74.22B",
+    "mcap": 74.217463808,
+    "pe_check": false,
+    "growth_check": false,
+    "debt_check": true,
+    "health": 76.101,
+    "trailing_pe": 11.424524,
+    "forward_pe": 23.680418,
+    "earnings_growth": -0.636,
+    "debt_to_equity": 76.101,
+    "earnings_date": "2027-01-28",
+    "weekly_available": true,
+    "monthly_available": true,
+    "is_new": false,
+    "added_timestamp": "2026-12-02T09:52:41.330633",
+    "reasoning": "Det: Price > BBU(233.50) | ADX: 11.4 | RSI 63.7 (Moderate: Selling Theta.)"
   },
   {
     "ticker": "JBHT",
@@ -146,7 +121,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-02T09:16:58.557205",
+    "added_timestamp": "2026-12-02T09:52:42.487241",
     "reasoning": "Det: Price > BBU(237.20) | ADX: 15.6 | RSI 62.1 (Moderate: Selling Theta.)"
   },
   {
@@ -171,7 +146,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-02T09:17:25.801039",
+    "added_timestamp": "2026-12-02T09:52:55.994076",
     "reasoning": "Det: Price > BBU(186.79) | ADX: 10.4 | RSI 65.6 (Moderate: Selling Theta.)"
   },
   {
@@ -196,7 +171,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-02T09:17:42.019863",
+    "added_timestamp": "2026-12-02T09:53:17.130641",
     "reasoning": "Det: Price < BBL(93.58) | ADX: 25.1 | RSI 36.0 (Moderate: Selling Theta.)"
   },
   {
@@ -221,7 +196,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-02T09:18:20.218320",
+    "added_timestamp": "2026-12-02T09:53:42.491809",
     "reasoning": "Det: Price > BBU(394.08) | ADX: 17.2 | RSI 62.8 (Moderate: Selling Theta.)"
   },
   {
@@ -246,7 +221,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-02T09:19:30.215534",
+    "added_timestamp": "2026-12-02T09:54:41.413701",
     "reasoning": "Det: Price > BBU(421.65) | ADX: 10.6 | RSI 62.6 (Moderate: Selling Theta.)"
   },
   {
@@ -271,7 +246,32 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-02T09:19:50.976479",
+    "added_timestamp": "2026-12-02T09:54:42.659349",
     "reasoning": "Det: Price > BBU(325.18) | ADX: 14.9 | RSI 71.8 (Extreme: Buying Delta for sharp snap-back.)"
+  },
+  {
+    "ticker": "ZS",
+    "company": "Zscaler, Inc.",
+    "strategy": "Call Credit (Bearish)",
+    "type": "bearish",
+    "is_squeeze": false,
+    "price": 257.89,
+    "market_cap": 42327080960.0,
+    "market_cap_str": "42.33B",
+    "mcap": 42.32708096,
+    "pe_check": false,
+    "growth_check": false,
+    "debt_check": true,
+    "health": 66.233,
+    "trailing_pe": null,
+    "forward_pe": 45.355503,
+    "earnings_growth": null,
+    "debt_to_equity": 66.233,
+    "earnings_date": "2027-02-25",
+    "weekly_available": true,
+    "monthly_available": true,
+    "is_new": false,
+    "added_timestamp": "2026-12-02T09:54:48.991955",
+    "reasoning": "Det: Price > BBU(257.30) | ADX: 22.9 | RSI 67.9 (Moderate: Selling Theta.)"
   }
 ]
