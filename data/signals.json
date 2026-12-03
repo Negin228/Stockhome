@@ -1,5 +1,5 @@
 {
-  "generated_at_pt": "12-03-2026 13:20",
+  "generated_at_pt": "12-03-2026 13:55",
   "buys": [
     {
       "bb_lower": 89.73,
@@ -44,15 +44,15 @@
       "rvol": 1.78,
       "atr": 8.57,
       "put": {
-        "strike": 85.0,
-        "expiration": "Jan 15, 2027",
-        "exp_type": "MONTHLY",
+        "strike": null,
+        "expiration": null,
+        "premium": null,
+        "delta_percent": null,
+        "premium_percent": null,
+        "metric_sum": null,
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 5.725,
-        "delta_percent": 12.71308276853563,
-        "premium_percent": 5.879030601766276,
-        "metric_sum": 18.592113370301906
+        "exp_type": null
       }
     },
     {
