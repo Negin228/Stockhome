@@ -1,130 +1,5 @@
 [
   {
-    "ticker": "ED",
-    "company": "Consolidated Edison, Inc.",
-    "strategy": "Call Credit (Bearish)",
-    "type": "bearish",
-    "is_squeeze": false,
-    "price": 121.69,
-    "market_cap": 45169381376.0,
-    "market_cap_str": "45.17B",
-    "mcap": 45.169381376,
-    "pe_check": true,
-    "growth_check": true,
-    "debt_check": false,
-    "health": 106.442,
-    "trailing_pe": 19.532906,
-    "forward_pe": 18.710312,
-    "earnings_growth": 0.113,
-    "debt_to_equity": 106.442,
-    "earnings_date": "2027-02-18",
-    "weekly_available": false,
-    "monthly_available": true,
-    "is_new": true,
-    "added_timestamp": "2026-12-05T00:33:55.620488",
-    "reasoning": "Det: Price > BBU(121.42) | ADX: 33.5 | RSI 64.0 (Moderate: Selling Theta.)"
-  },
-  {
-    "ticker": "LMT",
-    "company": "Lockheed Martin Corporation",
-    "strategy": "Call Credit (Bearish)",
-    "type": "bearish",
-    "is_squeeze": false,
-    "price": 627.11,
-    "market_cap": 144865312768.0,
-    "market_cap_str": "144.87B",
-    "mcap": 144.865312768,
-    "pe_check": true,
-    "growth_check": true,
-    "debt_check": false,
-    "health": 203.697,
-    "trailing_pe": 22.269531,
-    "forward_pe": 18.81297,
-    "earnings_growth": 0.14,
-    "debt_to_equity": 203.697,
-    "earnings_date": "2027-01-26",
-    "weekly_available": true,
-    "monthly_available": true,
-    "is_new": true,
-    "added_timestamp": "2026-12-05T00:36:29.355276",
-    "reasoning": "Det: Price > BBU(626.78) | ADX: 22.2 | RSI 64.1 (Moderate: Selling Theta.)"
-  },
-  {
-    "ticker": "MCD",
-    "company": "McDonald's Corporation",
-    "strategy": "Call Credit (Bearish)",
-    "type": "bearish",
-    "is_squeeze": false,
-    "price": 284.64,
-    "market_cap": 200894578688.0,
-    "market_cap_str": "200.89B",
-    "mcap": 200.894578688,
-    "pe_check": true,
-    "growth_check": true,
-    "debt_check": false,
-    "health": null,
-    "trailing_pe": 22.518988,
-    "forward_pe": 20.866951,
-    "earnings_growth": 0.091,
-    "debt_to_equity": null,
-    "earnings_date": "2027-02-11",
-    "weekly_available": true,
-    "monthly_available": true,
-    "is_new": true,
-    "added_timestamp": "2026-12-05T00:36:40.569873",
-    "reasoning": "Det: Price > BBU(284.40) | ADX: 32.4 | RSI 66.1 (Moderate: Selling Theta.)"
-  },
-  {
-    "ticker": "SJM",
-    "company": "The J.M. Smucker Company",
-    "strategy": "Call Credit (Bearish)",
-    "type": "bearish",
-    "is_squeeze": false,
-    "price": 136.16,
-    "market_cap": 14562496512.0,
-    "market_cap_str": "14.56B",
-    "mcap": 14.562496512,
-    "pe_check": true,
-    "growth_check": true,
-    "debt_check": false,
-    "health": 117.184,
-    "trailing_pe": 61.89091,
-    "forward_pe": 12.378846,
-    "earnings_growth": 0.031,
-    "debt_to_equity": 117.184,
-    "earnings_date": "2027-02-25",
-    "weekly_available": false,
-    "monthly_available": true,
-    "is_new": true,
-    "added_timestamp": "2026-12-05T00:38:23.106335",
-    "reasoning": "Det: Price > BBU(136.14) | ADX: 19.1 | RSI 60.8 (Moderate: Selling Theta.)"
-  },
-  {
-    "ticker": "TRGP",
-    "company": "Targa Resources, Inc.",
-    "strategy": "Call Credit (Bearish)",
-    "type": "bearish",
-    "is_squeeze": false,
-    "price": 312.09,
-    "market_cap": 66932199424.0,
-    "market_cap_str": "66.93B",
-    "mcap": 66.932199424,
-    "pe_check": true,
-    "growth_check": true,
-    "debt_check": false,
-    "health": 501.048,
-    "trailing_pe": 27.618584,
-    "forward_pe": 25.285227,
-    "earnings_growth": 0.376,
-    "debt_to_equity": 501.048,
-    "earnings_date": "2027-02-18",
-    "weekly_available": false,
-    "monthly_available": true,
-    "is_new": true,
-    "added_timestamp": "2026-12-05T00:38:38.470041",
-    "reasoning": "Det: Price > BBU(312.01) | ADX: 17.6 | RSI 62.8 (Moderate: Selling Theta.)"
-  },
-  {
     "ticker": "AKAM",
     "company": "Akamai Technologies, Inc.",
     "strategy": "Call Credit (Bearish)",
@@ -146,7 +21,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:32:27.590763",
+    "added_timestamp": "2026-12-05T01:09:55.555324",
     "reasoning": "Det: Price > BBU(103.17) | ADX: 19.4 | RSI 69.0 (Moderate: Selling Theta.)"
   },
   {
@@ -171,7 +46,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:33:12.420714",
+    "added_timestamp": "2026-12-05T01:10:09.284608",
     "reasoning": "Det: Price > BBU(291.95) | ADX: 34.4 | RSI 71.9 (Extreme: Buying Delta for sharp snap-back.)"
   },
   {
@@ -196,7 +71,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:33:33.728458",
+    "added_timestamp": "2026-12-05T01:10:44.315583",
     "reasoning": "Det: Price > BBU(183.23) | ADX: 18.4 | RSI 63.1 (Moderate: Selling Theta.)"
   },
   {
@@ -221,8 +96,33 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:33:45.347870",
+    "added_timestamp": "2026-12-05T01:10:54.862942",
     "reasoning": "Det: Price > BBU(107.58) | ADX: 21.7 | RSI 62.5 (Moderate: Selling Theta.)"
+  },
+  {
+    "ticker": "ED",
+    "company": "Consolidated Edison, Inc.",
+    "strategy": "Call Credit (Bearish)",
+    "type": "bearish",
+    "is_squeeze": false,
+    "price": 121.69,
+    "market_cap": 45169381376.0,
+    "market_cap_str": "45.17B",
+    "mcap": 45.169381376,
+    "pe_check": true,
+    "growth_check": true,
+    "debt_check": false,
+    "health": 106.442,
+    "trailing_pe": 19.532906,
+    "forward_pe": 18.710312,
+    "earnings_growth": 0.113,
+    "debt_to_equity": 106.442,
+    "earnings_date": "2027-02-18",
+    "weekly_available": false,
+    "monthly_available": true,
+    "is_new": false,
+    "added_timestamp": "2026-12-05T01:10:56.642030",
+    "reasoning": "Det: Price > BBU(121.42) | ADX: 33.5 | RSI 64.0 (Moderate: Selling Theta.)"
   },
   {
     "ticker": "CPRT",
@@ -246,7 +146,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:33:59.766750",
+    "added_timestamp": "2026-12-05T01:10:56.995544",
     "reasoning": "Det: Price < BBL(28.62) | ADX: 30.2 | RSI 37.2 (Moderate: Selling Theta.)"
   },
   {
@@ -271,7 +171,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:34:11.794212",
+    "added_timestamp": "2026-12-05T01:10:57.842703",
     "reasoning": "Det: Price > BBU(262.47) | ADX: 17.5 | RSI 63.1 (Moderate: Selling Theta.)"
   },
   {
@@ -296,7 +196,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:34:23.416875",
+    "added_timestamp": "2026-12-05T01:10:59.731618",
     "reasoning": "Det: Price < BBL(74.05) | ADX: 15.7 | RSI 35.2 (Moderate: Selling Theta.)"
   },
   {
@@ -321,7 +221,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:34:57.808299",
+    "added_timestamp": "2026-12-05T01:11:36.526048",
     "reasoning": "Det: Price < BBL(657.01) | ADX: 14.3 | RSI 34.7 (Moderate: Selling Theta.)"
   },
   {
@@ -346,7 +246,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:35:13.161798",
+    "added_timestamp": "2026-12-05T01:11:49.016049",
     "reasoning": "Det: Price > BBU(164.24) | ADX: 29.0 | RSI 73.2 (Extreme: Buying Delta for sharp snap-back.)"
   },
   {
@@ -371,7 +271,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:35:21.195762",
+    "added_timestamp": "2026-12-05T01:11:55.656478",
     "reasoning": "Det: Price > BBU(31.69) | ADX: 31.0 | RSI 67.9 (Moderate: Selling Theta.)"
   },
   {
@@ -396,7 +296,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:35:38.752985",
+    "added_timestamp": "2026-12-05T01:11:58.296191",
     "reasoning": "Det: Price < BBL(20.41) | ADX: 29.9 | RSI 37.6 (Moderate: Selling Theta.)"
   },
   {
@@ -421,7 +321,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:35:44.978851",
+    "added_timestamp": "2026-12-05T01:11:59.007223",
     "reasoning": "Det: Price > BBU(268.78) | ADX: 20.6 | RSI 68.6 (Moderate: Selling Theta.)"
   },
   {
@@ -446,8 +346,58 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:36:27.617211",
+    "added_timestamp": "2026-12-05T01:12:27.523395",
     "reasoning": "Det: Price > BBU(191.49) | ADX: 14.5 | RSI 67.2 (Moderate: Selling Theta.)"
+  },
+  {
+    "ticker": "LMT",
+    "company": "Lockheed Martin Corporation",
+    "strategy": "Call Credit (Bearish)",
+    "type": "bearish",
+    "is_squeeze": false,
+    "price": 627.11,
+    "market_cap": 144865312768.0,
+    "market_cap_str": "144.87B",
+    "mcap": 144.865312768,
+    "pe_check": true,
+    "growth_check": true,
+    "debt_check": false,
+    "health": 203.697,
+    "trailing_pe": 22.269531,
+    "forward_pe": 18.81297,
+    "earnings_growth": 0.14,
+    "debt_to_equity": 203.697,
+    "earnings_date": "2027-01-26",
+    "weekly_available": true,
+    "monthly_available": true,
+    "is_new": false,
+    "added_timestamp": "2026-12-05T01:12:30.013023",
+    "reasoning": "Det: Price > BBU(626.78) | ADX: 22.2 | RSI 64.1 (Moderate: Selling Theta.)"
+  },
+  {
+    "ticker": "MCD",
+    "company": "McDonald's Corporation",
+    "strategy": "Call Credit (Bearish)",
+    "type": "bearish",
+    "is_squeeze": false,
+    "price": 284.64,
+    "market_cap": 200894578688.0,
+    "market_cap_str": "200.89B",
+    "mcap": 200.894578688,
+    "pe_check": true,
+    "growth_check": true,
+    "debt_check": false,
+    "health": null,
+    "trailing_pe": 22.518988,
+    "forward_pe": 20.866951,
+    "earnings_growth": 0.091,
+    "debt_to_equity": null,
+    "earnings_date": "2027-02-11",
+    "weekly_available": true,
+    "monthly_available": true,
+    "is_new": false,
+    "added_timestamp": "2026-12-05T01:12:47.983318",
+    "reasoning": "Det: Price > BBU(284.40) | ADX: 32.4 | RSI 66.1 (Moderate: Selling Theta.)"
   },
   {
     "ticker": "MSFT",
@@ -471,7 +421,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:36:48.893067",
+    "added_timestamp": "2026-12-05T01:12:56.493888",
     "reasoning": "Det: Price < BBL(453.65) | ADX: 23.6 | RSI 27.2 (Extreme: Buying Delta for sharp snap-back.)"
   },
   {
@@ -496,7 +446,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:37:17.706544",
+    "added_timestamp": "2026-12-05T01:12:58.765904",
     "reasoning": "Det: Price > BBU(580.96) | ADX: 26.4 | RSI 70.8 (Extreme: Buying Delta for sharp snap-back.)"
   },
   {
@@ -521,7 +471,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:37:20.042206",
+    "added_timestamp": "2026-12-05T01:12:59.027605",
     "reasoning": "Det: Price > BBU(270.94) | ADX: 12.9 | RSI 62.0 (Moderate: Selling Theta.)"
   },
   {
@@ -546,7 +496,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:37:29.234084",
+    "added_timestamp": "2026-12-05T01:13:00.073541",
     "reasoning": "Det: Price > BBU(113.16) | ADX: 22.1 | RSI 63.2 (Moderate: Selling Theta.)"
   },
   {
@@ -571,7 +521,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:37:32.897111",
+    "added_timestamp": "2026-12-05T01:13:00.335985",
     "reasoning": "Det: Price > BBU(448.67) | ADX: 22.6 | RSI 74.6 (Extreme: Buying Delta for sharp snap-back.)"
   },
   {
@@ -596,8 +546,58 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:37:53.040762",
+    "added_timestamp": "2026-12-05T01:13:21.722644",
     "reasoning": "Det: Price > BBU(269.62) | ADX: 18.2 | RSI 66.6 (Moderate: Selling Theta.)"
+  },
+  {
+    "ticker": "SJM",
+    "company": "The J.M. Smucker Company",
+    "strategy": "Call Credit (Bearish)",
+    "type": "bearish",
+    "is_squeeze": false,
+    "price": 136.16,
+    "market_cap": 14562496512.0,
+    "market_cap_str": "14.56B",
+    "mcap": 14.562496512,
+    "pe_check": true,
+    "growth_check": true,
+    "debt_check": false,
+    "health": 117.184,
+    "trailing_pe": 61.89091,
+    "forward_pe": 12.378846,
+    "earnings_growth": 0.031,
+    "debt_to_equity": 117.184,
+    "earnings_date": "2027-02-25",
+    "weekly_available": false,
+    "monthly_available": true,
+    "is_new": false,
+    "added_timestamp": "2026-12-05T01:13:55.590388",
+    "reasoning": "Det: Price > BBU(136.14) | ADX: 19.1 | RSI 60.8 (Moderate: Selling Theta.)"
+  },
+  {
+    "ticker": "TRGP",
+    "company": "Targa Resources, Inc.",
+    "strategy": "Call Credit (Bearish)",
+    "type": "bearish",
+    "is_squeeze": false,
+    "price": 312.09,
+    "market_cap": 66932199424.0,
+    "market_cap_str": "66.93B",
+    "mcap": 66.932199424,
+    "pe_check": true,
+    "growth_check": true,
+    "debt_check": false,
+    "health": 501.048,
+    "trailing_pe": 27.618584,
+    "forward_pe": 25.285227,
+    "earnings_growth": 0.376,
+    "debt_to_equity": 501.048,
+    "earnings_date": "2027-02-18",
+    "weekly_available": false,
+    "monthly_available": true,
+    "is_new": false,
+    "added_timestamp": "2026-12-05T01:13:57.504478",
+    "reasoning": "Det: Price > BBU(312.01) | ADX: 17.6 | RSI 62.8 (Moderate: Selling Theta.)"
   },
   {
     "ticker": "UDR",
@@ -621,7 +621,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:38:56.000936",
+    "added_timestamp": "2026-12-05T01:13:59.505302",
     "reasoning": "Det: Price > BBU(37.28) | ADX: 23.8 | RSI 65.0 (Moderate: Selling Theta.)"
   },
   {
@@ -646,7 +646,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:39:08.663316",
+    "added_timestamp": "2026-12-05T01:14:00.473167",
     "reasoning": "Det: Price > BBU(334.76) | ADX: 18.8 | RSI 71.0 (Extreme: Buying Delta for sharp snap-back.)"
   },
   {
@@ -671,7 +671,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:39:12.729263",
+    "added_timestamp": "2026-12-05T01:14:00.647020",
     "reasoning": "Det: Price > BBU(48.15) | ADX: 12.1 | RSI 64.9 (Moderate: Selling Theta.)"
   },
   {
@@ -696,7 +696,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:39:26.614014",
+    "added_timestamp": "2026-12-05T01:14:17.436009",
     "reasoning": "Det: Price > BBU(252.10) | ADX: 13.4 | RSI 64.1 (Moderate: Selling Theta.)"
   },
   {
@@ -721,7 +721,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:39:39.246435",
+    "added_timestamp": "2026-12-05T01:14:37.801473",
     "reasoning": "Det: Price > BBU(294.43) | ADX: 26.1 | RSI 74.7 (Extreme: Buying Delta for sharp snap-back.)"
   },
   {
@@ -746,7 +746,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-05T00:39:45.050628",
+    "added_timestamp": "2026-12-05T01:14:47.862928",
     "reasoning": "Det: Price > BBU(120.37) | ADX: 21.6 | RSI 66.9 (Moderate: Selling Theta.)"
   }
 ]
