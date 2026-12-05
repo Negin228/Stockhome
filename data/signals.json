@@ -1,5 +1,5 @@
 {
-  "generated_at_pt": "12-04-2026 18:20",
+  "generated_at_pt": "12-04-2026 18:55",
   "buys": [
     {
       "bb_lower": 87.14,
@@ -45,14 +45,14 @@
       "atr": 8.49,
       "put": {
         "strike": 80.0,
-        "expiration": "Jan 15, 2027",
-        "exp_type": "MONTHLY",
+        "expiration": "Jan 22, 2027",
+        "exp_type": "WEEKLY",
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 6.325,
+        "premium": 7.675000000000001,
         "delta_percent": 12.395970214629866,
-        "premium_percent": 6.926193604905826,
-        "metric_sum": 19.322163819535692
+        "premium_percent": 8.404511607533948,
+        "metric_sum": 20.800481822163814
       }
     },
     {
@@ -99,14 +99,14 @@
       "atr": 0.44,
       "put": {
         "strike": 5.0,
-        "expiration": "Dec 18, 2026",
+        "expiration": "Jan 15, 2027",
         "exp_type": "MONTHLY",
         "weekly_available": false,
         "monthly_available": true,
-        "premium": 0.375,
+        "premium": 0.5,
         "delta_percent": 38.80048959608323,
-        "premium_percent": 4.589963280293758,
-        "metric_sum": 43.39045287637699
+        "premium_percent": 6.119951040391677,
+        "metric_sum": 44.92044063647491
       }
     },
     {
@@ -207,14 +207,14 @@
       "atr": 9.35,
       "put": {
         "strike": 160.0,
-        "expiration": "Jan 15, 2027",
-        "exp_type": "MONTHLY",
+        "expiration": "Jan 22, 2027",
+        "exp_type": "WEEKLY",
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 3.045,
-        "delta_percent": 11.224546412916823,
-        "premium_percent": 1.6895078510791768,
-        "metric_sum": 12.914054263996
+        "premium": 3.625,
+        "delta_percent": 11.224544308441066,
+        "premium_percent": 2.011318918011882,
+        "metric_sum": 13.235863226452949
       }
     },
     {
@@ -266,9 +266,9 @@
         "weekly_available": true,
         "monthly_available": true,
         "premium": 2.66,
-        "delta_percent": 10.016575893914274,
-        "premium_percent": 3.1494198437130008,
-        "metric_sum": 13.165995737627274
+        "delta_percent": 10.016574918514253,
+        "premium_percent": 3.1494198778520013,
+        "metric_sum": 13.165994796366254
       }
     },
     {
@@ -369,14 +369,14 @@
       "atr": 8.51,
       "put": {
         "strike": 55.0,
-        "expiration": "Jan 15, 2027",
-        "exp_type": "MONTHLY",
+        "expiration": "Jan 22, 2027",
+        "exp_type": "WEEKLY",
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 6.85,
+        "premium": 7.675000000000001,
         "delta_percent": 14.596275315461831,
-        "premium_percent": 10.636645710710663,
-        "metric_sum": 25.232921026172495
+        "premium_percent": 11.917701580978736,
+        "metric_sum": 26.513976896440568
       }
     }
   ],
