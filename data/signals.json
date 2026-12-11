@@ -1,5 +1,5 @@
 {
-  "generated_at_pt": "12-11-2026 01:54",
+  "generated_at_pt": "12-11-2026 02:28",
   "buys": [
     {
       "bb_lower": 62.63,
@@ -1340,15 +1340,15 @@
       "rvol": 0.75,
       "atr": 8.69,
       "put": {
-        "strike": null,
-        "expiration": null,
-        "premium": null,
-        "delta_percent": null,
-        "premium_percent": null,
-        "metric_sum": null,
+        "strike": 130.0,
+        "expiration": "Dec 18, 2026",
+        "exp_type": "MONTHLY",
         "weekly_available": false,
         "monthly_available": true,
-        "exp_type": null
+        "premium": 8.0,
+        "delta_percent": 29.023804324088225,
+        "premium_percent": 4.367765887748417,
+        "metric_sum": 33.391570211836644
       }
     },
     {
@@ -1394,15 +1394,15 @@
       "rvol": 0.95,
       "atr": 8.67,
       "put": {
-        "strike": null,
-        "expiration": null,
-        "premium": null,
-        "delta_percent": null,
-        "premium_percent": null,
-        "metric_sum": null,
+        "strike": 115.0,
+        "expiration": "Jan 15, 2027",
+        "exp_type": "MONTHLY",
         "weekly_available": true,
         "monthly_available": true,
-        "exp_type": null
+        "premium": 4.27,
+        "delta_percent": 10.505836575875486,
+        "premium_percent": 3.3229571984435795,
+        "metric_sum": 13.828793774319067
       }
     },
     {
@@ -1448,15 +1448,15 @@
       "rvol": 1.02,
       "atr": 7.77,
       "put": {
-        "strike": null,
-        "expiration": null,
-        "premium": null,
-        "delta_percent": null,
-        "premium_percent": null,
-        "metric_sum": null,
+        "strike": 55.0,
+        "expiration": "Jan 29, 2027",
+        "exp_type": "WEEKLY",
         "weekly_available": true,
         "monthly_available": true,
-        "exp_type": null
+        "premium": 5.26,
+        "delta_percent": 14.503344575610939,
+        "premium_percent": 8.176589227859754,
+        "metric_sum": 22.679933803470693
       }
     }
   ],
