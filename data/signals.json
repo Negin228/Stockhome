@@ -1,5 +1,5 @@
 {
-  "generated_at_pt": "12-16-2026 00:59",
+  "generated_at_pt": "12-16-2026 01:34",
   "buys": [
     {
       "bb_lower": NaN,
@@ -2258,15 +2258,15 @@
       "rvol": 1.42,
       "atr": NaN,
       "put": {
-        "strike": 37.5,
-        "expiration": "Dec 18, 2026",
-        "exp_type": "MONTHLY",
+        "strike": null,
+        "expiration": null,
+        "premium": null,
+        "delta_percent": null,
+        "premium_percent": null,
+        "metric_sum": null,
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 1.085,
-        "delta_percent": 48.79147890208931,
-        "premium_percent": 1.4816332104328824,
-        "metric_sum": 50.27311211252219
+        "exp_type": null
       }
     },
     {
@@ -2312,15 +2312,15 @@
       "rvol": 0.93,
       "atr": NaN,
       "put": {
-        "strike": 130.0,
-        "expiration": "Dec 18, 2026",
-        "exp_type": "MONTHLY",
+        "strike": null,
+        "expiration": null,
+        "premium": null,
+        "delta_percent": null,
+        "premium_percent": null,
+        "metric_sum": null,
         "weekly_available": false,
         "monthly_available": true,
-        "premium": 8.0,
-        "delta_percent": 26.287139941029718,
-        "premium_percent": 4.53617600362894,
-        "metric_sum": 30.82331594465866
+        "exp_type": null
       }
     },
     {
@@ -2366,15 +2366,15 @@
       "rvol": 1.16,
       "atr": NaN,
       "put": {
-        "strike": 110.0,
-        "expiration": "Jan 22, 2027",
-        "exp_type": "WEEKLY",
+        "strike": null,
+        "expiration": null,
+        "premium": null,
+        "delta_percent": null,
+        "premium_percent": null,
+        "metric_sum": null,
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 3.95,
-        "delta_percent": 10.974425380382002,
-        "premium_percent": 3.1968274522499196,
-        "metric_sum": 14.171252832631922
+        "exp_type": null
       }
     },
     {
@@ -2420,15 +2420,15 @@
       "rvol": 0.82,
       "atr": NaN,
       "put": {
-        "strike": 50.0,
-        "expiration": "Jan 29, 2027",
-        "exp_type": "WEEKLY",
+        "strike": null,
+        "expiration": null,
+        "premium": null,
+        "delta_percent": null,
+        "premium_percent": null,
+        "metric_sum": null,
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 4.77,
-        "delta_percent": 11.90979563072586,
-        "premium_percent": 8.403805496828753,
-        "metric_sum": 20.313601127554612
+        "exp_type": null
       }
     }
   ],
