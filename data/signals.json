@@ -1,5 +1,5 @@
 {
-  "generated_at_pt": "12-17-2026 04:16",
+  "generated_at_pt": "12-17-2026 04:51",
   "buys": [
     {
       "bb_lower": 112.6,
@@ -422,15 +422,15 @@
       "rvol": 1.36,
       "atr": 1.14,
       "put": {
-        "strike": 39.0,
+        "strike": 40.0,
         "expiration": "Jan 29, 2027",
         "exp_type": "WEEKLY",
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 0.5,
-        "delta_percent": 12.907545638364645,
-        "premium_percent": 1.116569927713274,
-        "metric_sum": 14.024115566077919
+        "premium": 1.29,
+        "delta_percent": 10.674405782938097,
+        "premium_percent": 2.8807504135002464,
+        "metric_sum": 13.555156196438343
       }
     },
     {
@@ -2263,10 +2263,10 @@
         "exp_type": "WEEKLY",
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 9.15,
+        "premium": 7.925,
         "delta_percent": 10.014446870443349,
-        "premium_percent": 2.166757397724851,
-        "metric_sum": 12.1812042681682
+        "premium_percent": 1.8766723909256222,
+        "metric_sum": 11.89111926136897
       }
     },
     {
@@ -2528,15 +2528,15 @@
       "rvol": 1.76,
       "atr": 0.72,
       "put": {
-        "strike": 19.0,
-        "expiration": "Dec 31, 2026",
-        "exp_type": "UNKNOWN",
+        "strike": 22.0,
+        "expiration": "Jan 29, 2027",
+        "exp_type": "WEEKLY",
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 0.09,
-        "delta_percent": 25.49019607843137,
-        "premium_percent": 0.3529411764705882,
-        "metric_sum": 25.843137254901958
+        "premium": 1.11,
+        "delta_percent": 13.725490196078432,
+        "premium_percent": 4.352941176470589,
+        "metric_sum": 18.07843137254902
       }
     },
     {
@@ -3398,9 +3398,9 @@
         "weekly_available": true,
         "monthly_available": true,
         "premium": 0.88,
-        "delta_percent": 12.446120689655165,
-        "premium_percent": 1.185344827586207,
-        "metric_sum": 13.631465517241372
+        "delta_percent": 12.446118170322332,
+        "premium_percent": 1.1853448616940976,
+        "metric_sum": 13.63146303201643
       }
     },
     {
