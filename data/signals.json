@@ -1,5 +1,5 @@
 {
-  "generated_at_pt": "12-18-2026 21:40",
+  "generated_at_pt": "12-18-2026 22:15",
   "buys": [
     {
       "bb_lower": 59.65,
@@ -206,15 +206,15 @@
       "rvol": 2.12,
       "atr": 3.31,
       "put": {
-        "strike": 55.0,
-        "expiration": "Jan 15, 2027",
-        "exp_type": "MONTHLY",
+        "strike": 57.0,
+        "expiration": "Jan 29, 2027",
+        "exp_type": "WEEKLY",
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 0.3,
-        "delta_percent": 14.089342574252234,
-        "premium_percent": 0.46860358595862417,
-        "metric_sum": 14.557946160210857
+        "premium": 1.075,
+        "delta_percent": 10.965318667861407,
+        "premium_percent": 1.67916284968507,
+        "metric_sum": 12.644481517546478
       }
     },
     {
@@ -314,15 +314,15 @@
       "rvol": 1.97,
       "atr": 4.59,
       "put": {
-        "strike": 150.0,
+        "strike": 165.0,
         "expiration": "Jan 15, 2027",
         "exp_type": "MONTHLY",
         "weekly_available": false,
         "monthly_available": true,
-        "premium": 0.475,
-        "delta_percent": 20.567674799354677,
-        "premium_percent": 0.25153569646871016,
-        "metric_sum": 20.819210495823388
+        "premium": 0.7250000000000001,
+        "delta_percent": 12.624442279290143,
+        "premium_percent": 0.38392290513645244,
+        "metric_sum": 13.008365184426596
       }
     },
     {
@@ -422,15 +422,15 @@
       "rvol": 2.38,
       "atr": 1.75,
       "put": {
-        "strike": null,
-        "expiration": null,
-        "premium": null,
-        "delta_percent": null,
-        "premium_percent": null,
-        "metric_sum": null,
+        "strike": 55.0,
+        "expiration": "Jan 15, 2027",
+        "exp_type": "MONTHLY",
         "weekly_available": false,
         "monthly_available": true,
-        "exp_type": null
+        "premium": 0.55,
+        "delta_percent": 19.930120832726743,
+        "premium_percent": 0.8006987916727326,
+        "metric_sum": 20.730819624399476
       }
     },
     {
