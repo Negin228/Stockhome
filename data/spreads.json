@@ -1,80 +1,5 @@
 [
   {
-    "ticker": "GE",
-    "company": "GE Aerospace",
-    "strategy": "Call Credit (Bearish)",
-    "type": "bearish",
-    "is_squeeze": false,
-    "price": 356.07,
-    "market_cap": 367945646080.0,
-    "market_cap_str": "367.95B",
-    "mcap": 367.94564608,
-    "pe_check": true,
-    "growth_check": true,
-    "debt_check": false,
-    "health": 115.989,
-    "trailing_pe": 40.833714,
-    "forward_pe": 38.18535,
-    "earnings_growth": 0.061,
-    "debt_to_equity": 115.989,
-    "earnings_date": "2027-01-21",
-    "weekly_available": true,
-    "monthly_available": true,
-    "is_new": true,
-    "added_timestamp": "2026-12-23T22:16:50.731860",
-    "reasoning": "Det: Price > BBU(354.95) | ADX: 12.8 | RSI 62.0 (Moderate: Selling Theta.)"
-  },
-  {
-    "ticker": "PLTR",
-    "company": "Palantir Technologies Inc.",
-    "strategy": "Call Credit (Bearish)",
-    "type": "bearish",
-    "is_squeeze": false,
-    "price": 207.83,
-    "market_cap": 500765884416.0,
-    "market_cap_str": "500.77B",
-    "mcap": 500.765884416,
-    "pe_check": true,
-    "growth_check": true,
-    "debt_check": true,
-    "health": 1.986,
-    "trailing_pe": 139.48322,
-    "forward_pe": 81.66529,
-    "earnings_growth": 1.372,
-    "debt_to_equity": 1.986,
-    "earnings_date": "2027-02-01",
-    "weekly_available": true,
-    "monthly_available": true,
-    "is_new": true,
-    "added_timestamp": "2026-12-23T22:19:37.432408",
-    "reasoning": "Det: Price > BBU(207.67) | ADX: 19.6 | RSI 69.2 (Moderate: Selling Theta.)"
-  },
-  {
-    "ticker": "VTR",
-    "company": "Ventas, Inc.",
-    "strategy": "Call Credit (Bearish)",
-    "type": "bearish",
-    "is_squeeze": false,
-    "price": 91.75,
-    "market_cap": 48519233536.0,
-    "market_cap_str": "48.52B",
-    "mcap": 48.519233536,
-    "pe_check": true,
-    "growth_check": false,
-    "debt_check": true,
-    "health": 77.464,
-    "trailing_pe": 176.44232,
-    "forward_pe": 145.63492,
-    "earnings_growth": -0.01,
-    "debt_to_equity": 77.464,
-    "earnings_date": "2027-02-03",
-    "weekly_available": false,
-    "monthly_available": true,
-    "is_new": true,
-    "added_timestamp": "2026-12-23T22:21:37.708481",
-    "reasoning": "Det: Price > BBU(91.33) | ADX: 12.9 | RSI 63.4 (Moderate: Selling Theta.)"
-  },
-  {
     "ticker": "AMZN",
     "company": "Amazon.com, Inc.",
     "strategy": "Call Credit (Bearish)",
@@ -96,7 +21,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:13:48.364109",
+    "added_timestamp": "2026-12-23T22:52:30.754396",
     "reasoning": "Det: Price > BBU(270.75) | ADX: 10.1 | RSI 63.0 (Moderate: Selling Theta.)"
   },
   {
@@ -121,7 +46,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:13:56.374166",
+    "added_timestamp": "2026-12-23T22:52:31.071386",
     "reasoning": "Det: Price > BBU(200.93) | ADX: 20.5 | RSI 70.4 (Extreme: Buying Delta for sharp snap-back.)"
   },
   {
@@ -146,7 +71,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:14:16.570357",
+    "added_timestamp": "2026-12-23T22:52:32.489592",
     "reasoning": "Det: Price > BBU(23.83) | ADX: 15.5 | RSI 69.5 (Moderate: Selling Theta.)"
   },
   {
@@ -171,7 +96,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:14:34.924352",
+    "added_timestamp": "2026-12-23T22:52:50.614105",
     "reasoning": "Det: Price > BBU(46.41) | ADX: 14.0 | RSI 61.0 (Moderate: Selling Theta.)"
   },
   {
@@ -196,7 +121,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:14:44.195593",
+    "added_timestamp": "2026-12-23T22:53:02.972163",
     "reasoning": "Det: Price < BBL(282.52) | ADX: 15.9 | RSI 38.0 (Moderate: Selling Theta.)"
   },
   {
@@ -221,7 +146,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:14:45.924201",
+    "added_timestamp": "2026-12-23T22:53:05.483650",
     "reasoning": "Det: Price > BBU(99.20) | ADX: 8.9 | RSI 62.1 (Moderate: Selling Theta.)"
   },
   {
@@ -246,8 +171,33 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:14:49.457777",
+    "added_timestamp": "2026-12-23T22:53:10.468547",
     "reasoning": "Det: Price > BBU(59.26) | ADX: 18.6 | RSI 65.7 (Moderate: Selling Theta.)"
+  },
+  {
+    "ticker": "GE",
+    "company": "GE Aerospace",
+    "strategy": "Call Credit (Bearish)",
+    "type": "bearish",
+    "is_squeeze": false,
+    "price": 356.07,
+    "market_cap": 367945646080.0,
+    "market_cap_str": "367.95B",
+    "mcap": 367.94564608,
+    "pe_check": true,
+    "growth_check": true,
+    "debt_check": false,
+    "health": 115.989,
+    "trailing_pe": 40.833714,
+    "forward_pe": 38.18535,
+    "earnings_growth": 0.061,
+    "debt_to_equity": 115.989,
+    "earnings_date": "2027-01-21",
+    "weekly_available": true,
+    "monthly_available": true,
+    "is_new": false,
+    "added_timestamp": "2026-12-23T22:54:26.774665",
+    "reasoning": "Det: Price > BBU(354.95) | ADX: 12.8 | RSI 62.0 (Moderate: Selling Theta.)"
   },
   {
     "ticker": "GM",
@@ -271,7 +221,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:16:58.950115",
+    "added_timestamp": "2026-12-23T22:54:30.643739",
     "reasoning": "Det: Price > BBU(89.36) | ADX: 15.2 | RSI 63.0 (Moderate: Selling Theta.)"
   },
   {
@@ -296,7 +246,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:17:09.512574",
+    "added_timestamp": "2026-12-23T22:54:31.181144",
     "reasoning": "Det: Price > BBU(505.35) | ADX: 11.5 | RSI 63.7 (Moderate: Selling Theta.)"
   },
   {
@@ -321,7 +271,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:17:48.327623",
+    "added_timestamp": "2026-12-23T22:54:34.067523",
     "reasoning": "Det: Price > BBU(113.77) | ADX: 23.7 | RSI 64.9 (Moderate: Selling Theta.)"
   },
   {
@@ -346,7 +296,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:18:13.022674",
+    "added_timestamp": "2026-12-23T22:54:41.343398",
     "reasoning": "Det: Price > BBU(273.75) | ADX: 13.5 | RSI 61.9 (Moderate: Selling Theta.)"
   },
   {
@@ -371,7 +321,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:18:57.153656",
+    "added_timestamp": "2026-12-23T22:55:27.024251",
     "reasoning": "Det: Price > BBU(119.81) | ADX: 11.9 | RSI 63.9 (Moderate: Selling Theta.)"
   },
   {
@@ -396,7 +346,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:19:08.790959",
+    "added_timestamp": "2026-12-23T22:55:30.817669",
     "reasoning": "Det: Price > BBU(22.32) | ADX: 13.6 | RSI 63.6 (Moderate: Selling Theta.)"
   },
   {
@@ -421,7 +371,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:19:12.320442",
+    "added_timestamp": "2026-12-23T22:55:31.038137",
     "reasoning": "Det: Price > BBU(199.98) | ADX: 21.7 | RSI 63.6 (Moderate: Selling Theta.)"
   },
   {
@@ -446,8 +396,33 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:19:13.289615",
+    "added_timestamp": "2026-12-23T22:55:31.097699",
     "reasoning": "Det: Price > BBU(63.52) | ADX: 19.9 | RSI 61.7 (Moderate: Selling Theta.)"
+  },
+  {
+    "ticker": "PLTR",
+    "company": "Palantir Technologies Inc.",
+    "strategy": "Call Credit (Bearish)",
+    "type": "bearish",
+    "is_squeeze": false,
+    "price": 207.83,
+    "market_cap": 500765884416.0,
+    "market_cap_str": "500.77B",
+    "mcap": 500.765884416,
+    "pe_check": true,
+    "growth_check": true,
+    "debt_check": true,
+    "health": 1.986,
+    "trailing_pe": 139.48322,
+    "forward_pe": 81.66529,
+    "earnings_growth": 1.372,
+    "debt_to_equity": 1.986,
+    "earnings_date": "2027-02-01",
+    "weekly_available": true,
+    "monthly_available": true,
+    "is_new": false,
+    "added_timestamp": "2026-12-23T22:55:32.593344",
+    "reasoning": "Det: Price > BBU(207.67) | ADX: 19.6 | RSI 69.2 (Moderate: Selling Theta.)"
   },
   {
     "ticker": "PLD",
@@ -471,7 +446,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:19:55.690590",
+    "added_timestamp": "2026-12-23T22:55:33.923916",
     "reasoning": "Det: Price > BBU(130.27) | ADX: 14.2 | RSI 65.5 (Moderate: Selling Theta.)"
   },
   {
@@ -496,7 +471,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:21:29.183816",
+    "added_timestamp": "2026-12-23T22:56:32.731933",
     "reasoning": "Det: Price > BBU(37.70) | ADX: 22.8 | RSI 68.4 (Moderate: Selling Theta.)"
   },
   {
@@ -521,8 +496,33 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:21:35.851274",
+    "added_timestamp": "2026-12-23T22:56:33.108240",
     "reasoning": "Det: Price > BBU(194.42) | ADX: 15.4 | RSI 64.4 (Moderate: Selling Theta.)"
+  },
+  {
+    "ticker": "VTR",
+    "company": "Ventas, Inc.",
+    "strategy": "Call Credit (Bearish)",
+    "type": "bearish",
+    "is_squeeze": false,
+    "price": 91.75,
+    "market_cap": 48519233536.0,
+    "market_cap_str": "48.52B",
+    "mcap": 48.519233536,
+    "pe_check": true,
+    "growth_check": false,
+    "debt_check": true,
+    "health": 77.464,
+    "trailing_pe": 176.44232,
+    "forward_pe": 145.63492,
+    "earnings_growth": -0.01,
+    "debt_to_equity": 77.464,
+    "earnings_date": "2027-02-03",
+    "weekly_available": false,
+    "monthly_available": true,
+    "is_new": false,
+    "added_timestamp": "2026-12-23T22:56:33.216877",
+    "reasoning": "Det: Price > BBU(91.33) | ADX: 12.9 | RSI 63.4 (Moderate: Selling Theta.)"
   },
   {
     "ticker": "VZ",
@@ -546,7 +546,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:21:41.328346",
+    "added_timestamp": "2026-12-23T22:56:33.429849",
     "reasoning": "Det: Price > BBU(50.38) | ADX: 18.6 | RSI 71.3 (Extreme: Buying Delta for sharp snap-back.)"
   },
   {
@@ -571,7 +571,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:21:45.809358",
+    "added_timestamp": "2026-12-23T22:56:33.697878",
     "reasoning": "Det: Price > BBU(146.43) | ADX: 15.0 | RSI 64.1 (Moderate: Selling Theta.)"
   },
   {
@@ -596,7 +596,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-23T22:21:55.841764",
+    "added_timestamp": "2026-12-23T22:56:34.415751",
     "reasoning": "Det: Price > BBU(260.60) | ADX: 20.3 | RSI 69.9 (Moderate: Selling Theta.)"
   }
 ]
