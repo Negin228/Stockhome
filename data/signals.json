@@ -1,5 +1,5 @@
 {
-  "generated_at_pt": "12-22-2026 21:13",
+  "generated_at_pt": "12-22-2026 21:48",
   "buys": [
     {
       "bb_lower": NaN,
@@ -44,15 +44,15 @@
       "rvol": 0.67,
       "atr": NaN,
       "put": {
-        "strike": 40.0,
+        "strike": 47.5,
         "expiration": "Jan 15, 2027",
         "exp_type": "MONTHLY",
         "weekly_available": false,
         "monthly_available": true,
-        "premium": 0.275,
-        "delta_percent": 35.096543890962195,
-        "premium_percent": 0.4462112607496349,
-        "metric_sum": 35.54275515171183
+        "premium": 0.3,
+        "delta_percent": 22.92714587051761,
+        "premium_percent": 0.48677592081778354,
+        "metric_sum": 23.413921791335394
       }
     },
     {
@@ -103,9 +103,9 @@
         "exp_type": "WEEKLY",
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 0.19999999999999998,
+        "premium": 0.2,
         "delta_percent": 12.060301507537682,
-        "premium_percent": 1.0050251256281406,
+        "premium_percent": 1.0050251256281408,
         "metric_sum": 13.065326633165823
       }
     },
@@ -152,15 +152,15 @@
       "rvol": 1.1,
       "atr": NaN,
       "put": {
-        "strike": 11.5,
-        "expiration": "Jan 29, 2027",
-        "exp_type": "WEEKLY",
+        "strike": 8.0,
+        "expiration": "Jan 15, 2027",
+        "exp_type": "MONTHLY",
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 0.19999999999999998,
-        "delta_percent": 10.714285714285719,
-        "premium_percent": 1.5527950310559004,
-        "metric_sum": 12.26708074534162
+        "premium": 0.15,
+        "delta_percent": 37.88819875776398,
+        "premium_percent": 1.1645962732919255,
+        "metric_sum": 39.05279503105591
       }
     },
     {
@@ -206,15 +206,15 @@
       "rvol": 1.0,
       "atr": NaN,
       "put": {
-        "strike": 115.0,
-        "expiration": "Jan 22, 2027",
-        "exp_type": "WEEKLY",
+        "strike": 95.0,
+        "expiration": "Dec 24, 2026",
+        "exp_type": "UNKNOWN",
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 1.4,
-        "delta_percent": 11.52484997691952,
-        "premium_percent": 1.0770887828896754,
-        "metric_sum": 12.601938759809194
+        "premium": 2.8,
+        "delta_percent": 26.91183258962917,
+        "premium_percent": 2.1541775657793507,
+        "metric_sum": 29.06601015540852
       }
     },
     {
@@ -319,10 +319,10 @@
         "exp_type": "WEEKLY",
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 0.775,
+        "premium": 0.77,
         "delta_percent": 12.364563416188652,
-        "premium_percent": 1.2348629700446145,
-        "metric_sum": 13.599426386233267
+        "premium_percent": 1.2268961121733588,
+        "metric_sum": 13.59145952836201
       }
     },
     {
@@ -368,15 +368,15 @@
       "rvol": 1.08,
       "atr": NaN,
       "put": {
-        "strike": 170.0,
+        "strike": 160.0,
         "expiration": "Jan 15, 2027",
         "exp_type": "MONTHLY",
         "weekly_available": false,
         "monthly_available": true,
-        "premium": 0.775,
-        "delta_percent": 10.147991543340375,
-        "premium_percent": 0.40961945031712477,
-        "metric_sum": 10.5576109936575
+        "premium": 0.55,
+        "delta_percent": 15.433403805496823,
+        "premium_percent": 0.29069767441860467,
+        "metric_sum": 15.724101479915428
       }
     },
     {
@@ -481,10 +481,10 @@
         "exp_type": "WEEKLY",
         "weekly_available": true,
         "monthly_available": true,
-        "premium": 1.575,
+        "premium": 1.68,
         "delta_percent": 12.728683172797206,
-        "premium_percent": 1.0181653629840326,
-        "metric_sum": 13.746848535781238
+        "premium_percent": 1.0860430538496346,
+        "metric_sum": 13.81472622664684
       }
     }
   ],
