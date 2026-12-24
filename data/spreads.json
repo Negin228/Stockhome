@@ -1,105 +1,5 @@
 [
   {
-    "ticker": "CZR",
-    "company": "Caesars Entertainment, Inc.",
-    "strategy": "Call Credit (Bearish)",
-    "type": "bearish",
-    "is_squeeze": false,
-    "price": 29.7,
-    "market_cap": 6053071360.0,
-    "market_cap_str": "6.05B",
-    "mcap": 6.05307136,
-    "pe_check": false,
-    "growth_check": false,
-    "debt_check": false,
-    "health": 748.955,
-    "trailing_pe": null,
-    "forward_pe": 533.501,
-    "earnings_growth": null,
-    "debt_to_equity": 748.955,
-    "earnings_date": "2027-02-16",
-    "weekly_available": true,
-    "monthly_available": true,
-    "is_new": true,
-    "added_timestamp": "2026-12-24T22:07:00.904827",
-    "reasoning": "Det: Price > BBU(29.65) | ADX: 17.1 | RSI 62.1 (Moderate: Selling Theta.)"
-  },
-  {
-    "ticker": "FOXA",
-    "company": "Fox Corporation",
-    "strategy": "Call Credit (Bearish)",
-    "type": "bearish",
-    "is_squeeze": false,
-    "price": 74.13,
-    "market_cap": 42098855936.0,
-    "market_cap_str": "42.10B",
-    "mcap": 42.098855936,
-    "pe_check": true,
-    "growth_check": true,
-    "debt_check": true,
-    "health": 59.88,
-    "trailing_pe": 15.772341,
-    "forward_pe": 13.921048,
-    "earnings_growth": 0.574,
-    "debt_to_equity": 59.88,
-    "earnings_date": "2027-02-04",
-    "weekly_available": false,
-    "monthly_available": true,
-    "is_new": true,
-    "added_timestamp": "2026-12-24T22:08:44.948353",
-    "reasoning": "Det: Price > BBU(74.00) | ADX: 23.5 | RSI 69.1 (Moderate: Selling Theta.)"
-  },
-  {
-    "ticker": "DOC",
-    "company": "Healthpeak Properties, Inc.",
-    "strategy": "Call Credit (Bearish)",
-    "type": "bearish",
-    "is_squeeze": false,
-    "price": 20.99,
-    "market_cap": 15239133184.0,
-    "market_cap_str": "15.24B",
-    "mcap": 15.239133184,
-    "pe_check": false,
-    "growth_check": false,
-    "debt_check": true,
-    "health": 89.5,
-    "trailing_pe": 38.163635,
-    "forward_pe": 149.92857,
-    "earnings_growth": null,
-    "debt_to_equity": 89.5,
-    "earnings_date": "2027-02-01",
-    "weekly_available": false,
-    "monthly_available": true,
-    "is_new": true,
-    "added_timestamp": "2026-12-24T22:09:06.308077",
-    "reasoning": "Det: Price > BBU(20.99) | ADX: 13.4 | RSI 65.2 (Moderate: Selling Theta.)"
-  },
-  {
-    "ticker": "RTX",
-    "company": "RTX Corporation",
-    "strategy": "Call Credit (Bearish)",
-    "type": "bearish",
-    "is_squeeze": false,
-    "price": 211.38,
-    "market_cap": 285244751872.0,
-    "market_cap_str": "285.24B",
-    "mcap": 285.244751872,
-    "pe_check": true,
-    "growth_check": true,
-    "debt_check": true,
-    "health": 54.758,
-    "trailing_pe": 33.49921,
-    "forward_pe": 26.113155,
-    "earnings_growth": 0.347,
-    "debt_to_equity": 54.758,
-    "earnings_date": "2027-01-26",
-    "weekly_available": true,
-    "monthly_available": true,
-    "is_new": true,
-    "added_timestamp": "2026-12-24T22:11:23.414360",
-    "reasoning": "Det: Price > BBU(211.30) | ADX: 16.3 | RSI 65.4 (Moderate: Selling Theta.)"
-  },
-  {
     "ticker": "T",
     "company": "AT&T Inc.",
     "strategy": "Put Debit (Bearish)",
@@ -121,7 +21,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:06:28.474673",
+    "added_timestamp": "2026-12-24T22:43:21.253437",
     "reasoning": "Det: Price > BBU(24.25) | ADX: 17.1 | RSI 71.9 (Extreme: Buying Delta for sharp snap-back.)"
   },
   {
@@ -146,8 +46,33 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:06:53.848757",
+    "added_timestamp": "2026-12-24T22:43:37.514840",
     "reasoning": "Det: Price > BBU(46.90) | ADX: 16.1 | RSI 63.6 (Moderate: Selling Theta.)"
+  },
+  {
+    "ticker": "CZR",
+    "company": "Caesars Entertainment, Inc.",
+    "strategy": "Call Credit (Bearish)",
+    "type": "bearish",
+    "is_squeeze": false,
+    "price": 29.7,
+    "market_cap": 6053071360.0,
+    "market_cap_str": "6.05B",
+    "mcap": 6.05307136,
+    "pe_check": false,
+    "growth_check": false,
+    "debt_check": false,
+    "health": 748.955,
+    "trailing_pe": null,
+    "forward_pe": 533.501,
+    "earnings_growth": null,
+    "debt_to_equity": 748.955,
+    "earnings_date": "2027-02-16",
+    "weekly_available": true,
+    "monthly_available": true,
+    "is_new": false,
+    "added_timestamp": "2026-12-24T22:43:50.018662",
+    "reasoning": "Det: Price > BBU(29.65) | ADX: 17.1 | RSI 62.1 (Moderate: Selling Theta.)"
   },
   {
     "ticker": "CPT",
@@ -171,7 +96,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:07:01.603766",
+    "added_timestamp": "2026-12-24T22:43:51.154897",
     "reasoning": "Det: Price > BBU(100.35) | ADX: 10.6 | RSI 67.2 (Moderate: Selling Theta.)"
   },
   {
@@ -196,7 +121,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:08:02.871956",
+    "added_timestamp": "2026-12-24T22:44:21.373566",
     "reasoning": "Det: Price > BBU(376.75) | ADX: 25.3 | RSI 71.2 (Extreme: Buying Delta for sharp snap-back.)"
   },
   {
@@ -221,8 +146,33 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:08:20.775838",
+    "added_timestamp": "2026-12-24T22:44:30.014585",
     "reasoning": "Det: Price > BBU(281.26) | ADX: 11.1 | RSI 64.8 (Moderate: Selling Theta.)"
+  },
+  {
+    "ticker": "FOXA",
+    "company": "Fox Corporation",
+    "strategy": "Call Credit (Bearish)",
+    "type": "bearish",
+    "is_squeeze": false,
+    "price": 74.13,
+    "market_cap": 42098855936.0,
+    "market_cap_str": "42.10B",
+    "mcap": 42.098855936,
+    "pe_check": true,
+    "growth_check": true,
+    "debt_check": true,
+    "health": 59.88,
+    "trailing_pe": 15.772341,
+    "forward_pe": 13.921048,
+    "earnings_growth": 0.574,
+    "debt_to_equity": 59.88,
+    "earnings_date": "2027-02-04",
+    "weekly_available": false,
+    "monthly_available": true,
+    "is_new": false,
+    "added_timestamp": "2026-12-24T22:44:58.551247",
+    "reasoning": "Det: Price > BBU(74.00) | ADX: 23.5 | RSI 69.1 (Moderate: Selling Theta.)"
   },
   {
     "ticker": "GE",
@@ -246,7 +196,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:08:53.464548",
+    "added_timestamp": "2026-12-24T22:45:05.469121",
     "reasoning": "Det: Price > BBU(358.15) | ADX: 14.3 | RSI 63.6 (Moderate: Selling Theta.)"
   },
   {
@@ -271,7 +221,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:08:58.350277",
+    "added_timestamp": "2026-12-24T22:45:13.393255",
     "reasoning": "Det: Price > BBU(91.29) | ADX: 19.1 | RSI 63.5 (Moderate: Selling Theta.)"
   },
   {
@@ -296,8 +246,33 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:09:05.595919",
+    "added_timestamp": "2026-12-24T22:45:20.164868",
     "reasoning": "Det: Price > BBU(513.90) | ADX: 12.3 | RSI 65.9 (Moderate: Selling Theta.)"
+  },
+  {
+    "ticker": "DOC",
+    "company": "Healthpeak Properties, Inc.",
+    "strategy": "Call Credit (Bearish)",
+    "type": "bearish",
+    "is_squeeze": false,
+    "price": 20.99,
+    "market_cap": 15239133184.0,
+    "market_cap_str": "15.24B",
+    "mcap": 15.239133184,
+    "pe_check": false,
+    "growth_check": false,
+    "debt_check": true,
+    "health": 89.5,
+    "trailing_pe": 38.163635,
+    "forward_pe": 149.92857,
+    "earnings_growth": null,
+    "debt_to_equity": 89.5,
+    "earnings_date": "2027-02-01",
+    "weekly_available": false,
+    "monthly_available": true,
+    "is_new": false,
+    "added_timestamp": "2026-12-24T22:45:20.195743",
+    "reasoning": "Det: Price > BBU(20.99) | ADX: 13.4 | RSI 65.2 (Moderate: Selling Theta.)"
   },
   {
     "ticker": "INVH",
@@ -321,7 +296,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:09:27.837557",
+    "added_timestamp": "2026-12-24T22:45:21.595356",
     "reasoning": "Det: Price > BBU(28.14) | ADX: 11.4 | RSI 65.7 (Moderate: Selling Theta.)"
   },
   {
@@ -346,7 +321,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:10:19.404147",
+    "added_timestamp": "2026-12-24T22:45:58.757477",
     "reasoning": "Det: Price > BBU(121.56) | ADX: 14.4 | RSI 69.0 (Moderate: Selling Theta.)"
   },
   {
@@ -371,7 +346,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:10:21.672012",
+    "added_timestamp": "2026-12-24T22:46:02.071631",
     "reasoning": "Det: Price > BBU(227.58) | ADX: 20.2 | RSI 61.8 (Moderate: Selling Theta.)"
   },
   {
@@ -396,7 +371,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:10:29.993045",
+    "added_timestamp": "2026-12-24T22:46:15.735750",
     "reasoning": "Det: Price > BBU(64.80) | ADX: 22.1 | RSI 64.2 (Moderate: Selling Theta.)"
   },
   {
@@ -421,8 +396,33 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:11:15.553874",
+    "added_timestamp": "2026-12-24T22:46:21.649317",
     "reasoning": "Det: Price > BBU(131.84) | ADX: 16.8 | RSI 68.8 (Moderate: Selling Theta.)"
+  },
+  {
+    "ticker": "RTX",
+    "company": "RTX Corporation",
+    "strategy": "Call Credit (Bearish)",
+    "type": "bearish",
+    "is_squeeze": false,
+    "price": 211.38,
+    "market_cap": 285244751872.0,
+    "market_cap_str": "285.24B",
+    "mcap": 285.244751872,
+    "pe_check": true,
+    "growth_check": true,
+    "debt_check": true,
+    "health": 54.758,
+    "trailing_pe": 33.49921,
+    "forward_pe": 26.113155,
+    "earnings_growth": 0.347,
+    "debt_to_equity": 54.758,
+    "earnings_date": "2027-01-26",
+    "weekly_available": true,
+    "monthly_available": true,
+    "is_new": false,
+    "added_timestamp": "2026-12-24T22:46:21.992189",
+    "reasoning": "Det: Price > BBU(211.30) | ADX: 16.3 | RSI 65.4 (Moderate: Selling Theta.)"
   },
   {
     "ticker": "SBAC",
@@ -446,7 +446,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:11:34.425187",
+    "added_timestamp": "2026-12-24T22:46:34.125311",
     "reasoning": "Det: Price > BBU(192.32) | ADX: 16.7 | RSI 64.8 (Moderate: Selling Theta.)"
   },
   {
@@ -471,7 +471,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:11:53.224016",
+    "added_timestamp": "2026-12-24T22:46:46.544457",
     "reasoning": "Det: Price > BBU(90.02) | ADX: 14.1 | RSI 61.6 (Moderate: Selling Theta.)"
   },
   {
@@ -496,7 +496,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:12:20.467969",
+    "added_timestamp": "2026-12-24T22:47:20.541068",
     "reasoning": "Det: Price > BBU(58.08) | ADX: 16.0 | RSI 61.2 (Moderate: Selling Theta.)"
   },
   {
@@ -521,7 +521,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:12:24.808307",
+    "added_timestamp": "2026-12-24T22:47:20.734782",
     "reasoning": "Det: Price > BBU(38.17) | ADX: 24.7 | RSI 74.2 (Extreme: Buying Delta for sharp snap-back.)"
   },
   {
@@ -546,7 +546,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:12:30.900053",
+    "added_timestamp": "2026-12-24T22:47:20.962135",
     "reasoning": "Det: Price > BBU(197.42) | ADX: 16.7 | RSI 66.8 (Moderate: Selling Theta.)"
   },
   {
@@ -571,7 +571,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:12:32.432447",
+    "added_timestamp": "2026-12-24T22:47:21.026599",
     "reasoning": "Det: Price > BBU(92.23) | ADX: 14.0 | RSI 67.9 (Moderate: Selling Theta.)"
   },
   {
@@ -596,7 +596,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:12:33.777125",
+    "added_timestamp": "2026-12-24T22:47:21.089957",
     "reasoning": "Det: Price > BBU(341.18) | ADX: 21.5 | RSI 66.0 (Moderate: Selling Theta.)"
   },
   {
@@ -621,7 +621,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:12:35.144129",
+    "added_timestamp": "2026-12-24T22:47:21.152271",
     "reasoning": "Det: Price > BBU(51.13) | ADX: 22.0 | RSI 73.2 (Extreme: Buying Delta for sharp snap-back.)"
   },
   {
@@ -646,7 +646,7 @@
     "weekly_available": true,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:12:39.195909",
+    "added_timestamp": "2026-12-24T22:47:21.279025",
     "reasoning": "Det: Price > BBU(445.43) | ADX: 20.6 | RSI 66.6 (Moderate: Selling Theta.)"
   },
   {
@@ -671,7 +671,7 @@
     "weekly_available": false,
     "monthly_available": true,
     "is_new": false,
-    "added_timestamp": "2026-12-24T22:12:55.477186",
+    "added_timestamp": "2026-12-24T22:47:21.745762",
     "reasoning": "Det: Price > BBU(263.99) | ADX: 22.4 | RSI 73.6 (Extreme: Buying Delta for sharp snap-back.)"
   }
 ]
